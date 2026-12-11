@@ -1,8 +1,8 @@
--- MySQL dump 10.13  Distrib 8.0.45, for Win64 (x86_64)
+-- MySQL dump 10.13  Distrib 8.0.42, for Win64 (x86_64)
 --
 -- Host: localhost    Database: abarrotes
 -- ------------------------------------------------------
--- Server version	5.5.27
+-- Server version	9.2.0
 
 /*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
 /*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
@@ -45,7 +45,7 @@ CREATE TABLE `empprov` (
 
 LOCK TABLES `empprov` WRITE;
 /*!40000 ALTER TABLE `empprov` DISABLE KEYS */;
-INSERT INTO `empprov` VALUES ('1001EMP','COCA COLA','6421456878','COCA@gmail.com','489745COCA','85974','SONORA','OBREGÓN','LAS TORRES','AGUA PRIETA','115','PROD BEBIDAS');
+INSERT INTO `empprov` VALUES ('1001EMP','COCA COLA','6421456878','COCA@gmail.com','489745COCA','85974','SONORA','OBREGÓN','LAS TORRES','AGUA PRIETA','115','PROD BEBIDAS'),('67','Barcel','6428536634','erikandres@gmail.com','GUME061204E10','85850','sonora','navojoa','miravalle','av valle imperial','1912','Comisionista');
 /*!40000 ALTER TABLE `empprov` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
@@ -58,4 +58,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-09-23 15:07:58
+-- Dump completed on 2026-12-11  0:15:22
